@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <h1 class="title">Image Gallery</h1>
+
+  <!-- Filter Buttons -->
+  <div class="filters">
+  <button data-filter="all">All</button>
+  <button data-filter="bread">Bread</button>
+  <button data-filter="cakes">Cakes</button>
+  <button data-filter="cookies">Cookies</button>
+</div>
+
+  <!-- Gallery -->
+  <div class="gallery">
+    <img src="images/img1.jpg" class="bread" />
+    <img src="images/img2.jpg" class="bread" />
+    <img src="images/img3.jpg" class="cakes" />
+    <img src="images/img4.jpg" class="cakes" />
+    <img src="images/img5.jpg" class="cookies" />
+    <img src="images/img6.jpg" class="cookies" />
+  </div>
+
+  <!-- Lightbox -->
+  <div id="lightbox">
+    <span id="close">&times;</span>
+    <img id="lightbox-img">
+    <button id="prev">Prev</button>
+    <button id="next">Next</button>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
